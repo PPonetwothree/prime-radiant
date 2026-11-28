@@ -1,0 +1,14 @@
+# Render Blueprint for the Node API (and site). In Render: New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: prime-radiant-api
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.13.0"
+      - key: GROQ_API_KEY
+        sync: false   # Render asks for the value when you create the service
