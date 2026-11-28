@@ -8,10 +8,10 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Replace YOUR-BACKEND-HOST with the deployed API's host, e.g. prime-radiant-api.onrender.com
+# Backend: the Render service from render.yaml
 [[redirects]]
   from = "/api/*"
-  to = "https://YOUR-BACKEND-HOST/api/:splat"
+  to = "https://prime-radiant-api.onrender.com/api/:splat"
   status = 200
   force = true
 
