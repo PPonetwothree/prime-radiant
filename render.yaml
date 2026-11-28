@@ -9,6 +9,6 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: NODE_VERSION
-        value: "22.13.0"
+        value: "22.23.5"
       - key: GROQ_API_KEY
         sync: false   # Render asks for the value when you create the service

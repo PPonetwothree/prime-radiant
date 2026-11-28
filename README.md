@@ -12,7 +12,7 @@ the website. No database needed.
 
 ## Run it
 
-Needs Node 22.13 or newer (for the built-in SQLite).
+Needs Node 22.14 or newer (for the built-in SQLite with full-text search; 22.13 lacks FTS5).
 
 ```
 npm install
